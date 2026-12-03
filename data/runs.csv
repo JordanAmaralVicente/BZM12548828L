@@ -269,3 +269,9 @@ ts,store,status,raw_items,matched,message
 2026-12-02T17:02:14-03:00,mercadolivre,bloqueado,0,0,HTTP 200 em https://www.mercadolivre.com.br/gz/account-verification?go=https%3A%2F%2Flista.m
 2026-12-02T17:02:14-03:00,casasbahia,bloqueado,0,0,HTTP 403 em https://www.casasbahia.com.br/playstation-5/b
 2026-12-02T17:02:14-03:00,psstore,ok,21,2,
+2026-12-03T11:23:49-03:00,amazon,ok,207,6,
+2026-12-03T11:23:49-03:00,carrefour,ok,58,2,
+2026-12-03T11:23:49-03:00,kabum,ok,129,4,
+2026-12-03T11:23:49-03:00,mercadolivre,bloqueado,0,0,HTTP 200 em https://www.mercadolivre.com.br/gz/account-verification?go=https%3A%2F%2Flista.m
+2026-12-03T11:23:49-03:00,casasbahia,bloqueado,0,0,HTTP 403 em https://www.casasbahia.com.br/playstation-5/b
+2026-12-03T11:23:49-03:00,psstore,ok,22,2,
