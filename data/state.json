@@ -1,14 +1,14 @@
 {
   "ps5-digital": {
-    "signal": "NEUTRO",
+    "signal": "AGUARDE",
     "min": 3597.0
   },
   "combo-digital": {
-    "signal": "AGUARDE",
+    "signal": "NEUTRO",
     "min": 4698.0
   },
   "ps5-disco": {
-    "signal": "NEUTRO",
+    "signal": "AGUARDE",
     "min": 3697.0
   },
   "ps5-pro": {
