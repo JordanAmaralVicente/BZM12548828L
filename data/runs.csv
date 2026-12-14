@@ -395,3 +395,9 @@ ts,store,status,raw_items,matched,message
 2026-12-13T08:32:29-03:00,mercadolivre,bloqueado,0,0,HTTP 200 em https://www.mercadolivre.com.br/gz/account-verification?go=https%3A%2F%2Flista.m
 2026-12-13T08:32:29-03:00,casasbahia,bloqueado,0,0,HTTP 403 em https://www.casasbahia.com.br/playstation-5/b
 2026-12-13T08:32:29-03:00,psstore,bloqueado,0,0,HTTP 403 em https://store.playstation.com/pt-br/search/grand%20theft%20auto%20vi
+2026-12-14T00:07:31-03:00,amazon,ok,216,6,
+2026-12-14T00:07:31-03:00,carrefour,ok,55,3,
+2026-12-14T00:07:31-03:00,kabum,ok,135,3,
+2026-12-14T00:07:31-03:00,mercadolivre,bloqueado,0,0,HTTP 200 em https://www.mercadolivre.com.br/gz/account-verification?go=https%3A%2F%2Flista.m
+2026-12-14T00:07:31-03:00,casasbahia,bloqueado,0,0,HTTP 403 em https://www.casasbahia.com.br/playstation-5/b
+2026-12-14T00:07:31-03:00,psstore,ok,22,2,
