@@ -1,6 +1,6 @@
 {
   "ps5-digital": {
-    "signal": "AGUARDE",
+    "signal": "COMPRA",
     "min": 3299.0
   },
   "combo-digital": {
@@ -8,7 +8,7 @@
     "min": 4698.0
   },
   "ps5-disco": {
-    "signal": "AGUARDE",
+    "signal": "NEUTRO",
     "min": 3697.0
   },
   "ps5-pro": {
