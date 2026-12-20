@@ -1,6 +1,6 @@
 {
   "ps5-digital": {
-    "signal": "COMPRA",
+    "signal": "AGUARDE",
     "min": 2997.0
   },
   "combo-digital": {
@@ -8,15 +8,15 @@
     "min": 4698.0
   },
   "ps5-disco": {
-    "signal": "COMPRA",
+    "signal": "AGUARDE",
     "min": 3427.0
   },
   "ps5-pro": {
-    "signal": "COMPRA",
+    "signal": "AGUARDE",
     "min": 5997.0
   },
   "combo-disco": {
-    "signal": "AGUARDE",
+    "signal": "NEUTRO",
     "min": 4948.9
   },
   "gta6-padrao": {
