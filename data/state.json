@@ -12,7 +12,7 @@
     "min": 3427.0
   },
   "ps5-pro": {
-    "signal": "AGUARDE",
+    "signal": "NEUTRO",
     "min": 5997.0
   },
   "combo-disco": {
@@ -20,7 +20,7 @@
     "min": 4948.9
   },
   "gta6-padrao": {
-    "signal": "NEUTRO",
+    "signal": "AGUARDE",
     "min": 397.49
   },
   "gta6-ultimate": {
